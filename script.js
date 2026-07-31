@@ -1,1 +1,0 @@
-const mv=document.querySelector('#mv');mv.addEventListener('error',()=>alert('Não foi possível carregar o modelo 3D. Atualize a página e tente novamente.'));
